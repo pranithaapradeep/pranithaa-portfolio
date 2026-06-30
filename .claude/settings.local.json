@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(npm install react-router-dom framer-motion lucide-react 2>&1)",
+      "PowerShell(npm install -D tailwindcss@3 postcss autoprefixer 2>&1)",
+      "PowerShell(npx tailwindcss init -p 2>&1)"
+    ]
+  }
+}
